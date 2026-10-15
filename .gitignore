@@ -1,0 +1,26 @@
+node_modules/
+out/
+dist/
+
+# Large or personal data: voices, recordings, training runs, fetched library
+data/voices/
+data/recordings/
+data/library/
+data/training/
+trainer/.venv/
+trainer/cache/
+__pycache__/
+
+# Each user's own corrections and Ganjoor records
+data/user_lexicon.tsv
+data/ganjoor/fetched.json
+data/ganjoor/poets.json
+
+*.log
+.DS_Store
+Thumbs.db
+
+# Downloaded source data (rebuildable)
+data/sources/
+data/out/
+data/recordings/metadata.csv

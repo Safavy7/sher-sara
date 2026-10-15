@@ -1,0 +1,1124 @@
+:root {
+  --bg: #f6f1e7;
+  --surface: #fffdf8;
+  --ink: #2a2520;
+  --dim: #7a7065;
+  --line: #e3dac9;
+  --accent: #1f5a7a;
+  --accent-ink: #ffffff;
+  --warn: #a85f08;
+  --good: #2c7449;
+  --now: #fdecc0;
+  --radius: 10px;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1b1a19;
+    --surface: #262422;
+    --ink: #ece6da;
+    --dim: #a59b8c;
+    --line: #3b3733;
+    --accent: #74b6d8;
+    --accent-ink: #10212b;
+    --warn: #e2a65a;
+    --good: #80c99d;
+    --now: #40371f;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Vazirmatn Variable', 'Segoe UI', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+main {
+  flex: 1;
+  overflow: auto;
+  padding: 20px 24px 40px;
+}
+
+main[hidden] {
+  display: none;
+}
+
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+button.primary,
+.switch button.on,
+.side button.on {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+button.ghost {
+  margin-inline-start: auto;
+  border-color: transparent;
+  background: none;
+  color: var(--dim);
+}
+
+.switch {
+  display: flex;
+  gap: 4px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--bg);
+}
+
+.switch button {
+  min-width: 96px;
+  border-color: transparent;
+  background: none;
+  font-weight: 600;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 10px;
+}
+
+.bar label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dim);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+select,
+input[type='text'],
+input[type='number'],
+input:not([type]) {
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 120px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 17px;
+  line-height: 2;
+  resize: vertical;
+}
+
+.hint,
+.note,
+.dim {
+  color: var(--dim);
+}
+
+.hint,
+.note {
+  margin: 6px 0;
+  font-size: 13.5px;
+}
+
+.note.bad {
+  color: var(--warn);
+}
+
+.facts,
+.cloud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 10px 0;
+}
+
+.chip {
+  padding: 1px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 13.5px;
+}
+
+.chip.good {
+  border-color: var(--good);
+  color: var(--good);
+}
+
+.chip.warn {
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+/* reading: writing the poem in */
+.composer {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.composer h2 {
+  margin: 6px 0 12px;
+  font-size: 20px;
+}
+
+.composer textarea {
+  min-height: 320px;
+}
+
+button.large {
+  padding: 9px 22px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+button.small {
+  padding: 3px 10px;
+  font-size: 13px;
+}
+
+/* reading: the poem */
+.reading {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.poemhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.poemhead h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.poemhead .titles p {
+  margin: 2px 0 0;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.seg {
+  display: inline-flex;
+  gap: 3px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.seg button {
+  padding: 5px 12px;
+  border-color: transparent;
+  background: none;
+}
+
+.seg button.on {
+  border-color: var(--line);
+  background: var(--surface);
+  box-shadow: 0 1px 3px rgb(0 0 0 / 12%);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+label.check {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.metreline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: 14px 0 4px;
+}
+
+.metreline label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+select.metre {
+  max-width: 30em;
+  font-size: 13.5px;
+}
+
+.poem {
+  margin-top: 10px;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.bait {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 120ms;
+}
+
+.bait + .bait {
+  margin-top: 2px;
+}
+
+.bait:hover {
+  background: color-mix(in srgb, var(--accent) 6%, transparent);
+}
+
+.bait.now {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.poem.fixing .bait {
+  cursor: default;
+}
+
+.baitnum {
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-color: transparent;
+  border-radius: 50%;
+  background: none;
+  color: var(--dim);
+  font-size: 13px;
+}
+
+.baitnum .go {
+  display: none;
+}
+
+.bait:hover .baitnum .n {
+  display: none;
+}
+
+.bait:hover .baitnum .go {
+  display: inline-flex;
+}
+
+.bait.now .baitnum {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.misras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 40px;
+}
+
+/* a line on its own (prose, a refrain) takes the whole width */
+.misras:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
+
+.poem .misra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2px 4px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  border-inline-start: 3px solid transparent;
+  transition: background 120ms;
+}
+
+.poem .misra.off {
+  border-inline-start-color: var(--warn);
+}
+
+.poem .misra.speaking {
+  background: var(--now);
+}
+
+.word {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+}
+
+.poem.fixing .word {
+  cursor: pointer;
+}
+
+.poem.fixing .word:hover {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.script {
+  font-size: 22px;
+  line-height: 2.1;
+}
+
+.word.unsure .script {
+  text-decoration: underline dotted var(--warn);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 9px;
+}
+
+.latin {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: var(--dim);
+}
+
+.punct {
+  align-self: flex-start;
+  font-size: 22px;
+  line-height: 2.1;
+  color: var(--dim);
+}
+
+/* reading: the player, always in reach below the poem */
+.player {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: 0 4px 16px rgb(0 0 0 / 14%);
+}
+
+.transport,
+.settings {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button.round {
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 50%;
+}
+
+button.round.big {
+  width: 50px;
+  height: 50px;
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.where {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--dim);
+}
+
+.timeline {
+  display: flex;
+  gap: 3px;
+  height: 10px;
+}
+
+.piece {
+  flex-basis: 0;
+  min-width: 4px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--dim) 28%, transparent);
+  cursor: pointer;
+}
+
+.piece:hover {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.piece .fill {
+  height: 100%;
+  background: var(--accent);
+}
+
+/* "next" and "previous" point the way the page reads */
+[dir='rtl'] .icon.flip {
+  transform: scaleX(-1);
+}
+
+.icon {
+  flex: none;
+}
+
+.spinner {
+  display: inline-block;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation-duration: 2.4s;
+  }
+}
+
+/* reading: the poem scrolls in its own space, with the player below it, never on top of it */
+main:has(> .recite.reading) {
+  overflow: hidden;
+  padding-bottom: 14px;
+}
+
+.recite.reading {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.recite.reading > * {
+  flex: none;
+}
+
+.recite.reading > .poem {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* the word editor */
+.card.editor {
+  width: min(680px, 94vw);
+}
+
+.preview {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+}
+
+.script.big {
+  font-size: 34px;
+  line-height: 1.8;
+}
+
+.preview .latin {
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.letter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 52px;
+  padding: 6px 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.letter .glyph {
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.soundpick,
+.vowelpick {
+  display: flex;
+  gap: 2px;
+}
+
+.soundpick button,
+.vowelpick button {
+  justify-content: center;
+  min-width: 24px;
+  padding: 1px 5px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.vowelpick button {
+  font-size: 18px;
+  line-height: 1.2;
+}
+
+.soundpick button.on,
+.vowelpick button.on,
+.choices button.on {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choices button {
+  flex-direction: column;
+  gap: 0;
+  padding: 2px 12px 6px;
+}
+
+details.typed {
+  margin-top: 14px;
+  color: var(--dim);
+}
+
+details.typed summary {
+  cursor: pointer;
+  font-size: 13.5px;
+}
+
+.bar.actions {
+  margin-top: 16px;
+}
+
+textarea.short {
+  min-height: 70px;
+  max-width: 760px;
+}
+
+.tryvoice {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+/* word card */
+.veil {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: rgb(0 0 0 / 35%);
+}
+
+.card {
+  width: min(560px, 92vw);
+  max-height: 86vh;
+  overflow: auto;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 12px 40px rgb(0 0 0 / 25%);
+}
+
+.card h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 0;
+}
+
+.card h3 .latin {
+  font-size: 16px;
+}
+
+.card h4 {
+  margin: 14px 0 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--dim);
+}
+
+.card input {
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.gloss {
+  margin: 2px 0 0;
+  color: var(--dim);
+  font-size: 13.5px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.options button {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  direction: ltr;
+  text-align: start;
+}
+
+.options .latin {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.options small {
+  color: var(--dim);
+}
+
+/* train */
+.train {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.side button {
+  text-align: start;
+}
+
+.pane h3 {
+  margin: 18px 0 8px;
+  font-size: 16px;
+}
+
+.pane h3:first-child {
+  margin-top: 0;
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+td {
+  padding: 3px 12px;
+  border-top: 1px solid var(--line);
+  text-align: start;
+}
+
+td.script {
+  font-size: 19px;
+  line-height: 1.8;
+}
+
+td.sym {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.list {
+  margin: 8px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.list li + li {
+  margin-top: 6px;
+}
+
+.list li button {
+  margin-inline-start: auto;
+}
+
+.list .script {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.list.lines li {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+}
+
+/* library and words */
+.library {
+  max-width: 1000px;
+}
+
+.library section + section {
+  margin-top: 30px;
+}
+
+.library h4 {
+  margin: 18px 0 8px;
+  font-size: 15px;
+}
+
+.summary {
+  margin: 0 0 22px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.works {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.workcard {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.workcard .state > * {
+  white-space: nowrap;
+}
+
+.workcard .poet {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.workcard .state {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 8px;
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.good,
+.bad {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.good {
+  color: var(--good);
+}
+
+.bad {
+  color: var(--warn);
+}
+
+.searchbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 560px;
+  padding: 2px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--dim);
+}
+
+.searchbox:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.searchbox input {
+  flex: 1;
+  padding: 7px 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  outline: none;
+}
+
+.poets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.poetsections,
+.lookup {
+  max-width: 760px;
+  margin-top: 12px;
+}
+
+.list li.chosen {
+  border-color: var(--good);
+}
+
+.latin.big {
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.list li .tag {
+  margin-inline-start: auto;
+  padding: 1px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 12px;
+  color: var(--dim);
+}
+
+.list li .tag + button {
+  margin-inline-start: 0;
+}
+
+.list.compact li {
+  padding: 3px 12px;
+}
+
+details.more {
+  margin-top: 26px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+details.more summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+details.more[open] summary {
+  margin-bottom: 10px;
+}
+
+/* recording */
+/* some section titles are a whole paragraph: one line of it, the rest on hover */
+.prompt .ptitle {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.prompt {
+  margin: 14px 0;
+  padding: 16px 20px;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.prompt.live {
+  border-color: #c0392b;
+}
+
+.prompt .script {
+  margin: 4px 0 0;
+  font-size: 28px;
+  line-height: 2.1;
+}
+
+/* the second half of a bait sits a little inward, as on a printed page */
+.prompt .misra + .misra {
+  margin-top: 6px;
+  padding-inline-start: 48px;
+  border-top: 1px dashed var(--line);
+}
+
+.prompt .latin {
+  margin: 0;
+  font-size: 15px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--dim);
+}
+
+.dot.ready {
+  background: var(--good);
+}
+
+.dot.recording {
+  background: #c0392b;
+}
+
+meter,
+progress {
+  width: 180px;
+  height: 10px;
+}
+
+.soon {
+  max-width: 560px;
+  padding: 18px 22px;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+}
+
+/* the metre chosen by hand: its names are long */
+select.metre {
+  max-width: 24em;
+  padding-block: 1px;
+  font-size: 13.5px;
+}
+
+.bar input.wide {
+  flex: 1;
+  min-width: 16em;
+}
+
+@media (max-width: 900px) {
+  .misras,
+  .player,
+  .cols {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,951 @@
+# word	pronunciation	kind	meaning — hand-written Dari readings. They are tried before the Wiktionary list.
+# kind: fn = small word that never takes an ezafe; vpres / vpast = verb stems; only = ignore other readings of this word.
+# an optional fifth column is an extra cost, for a reading that is the rarer one.
+و	u	fn	and
+و	wa	fn	and
+که	ki	fn,only	that, who
+چه	či	fn	what
+چه	ča	fn	(in چه…چه)
+چو	ču	fn,only	like, when
+چون	čūn	fn,only	like, because
+از	az	fn,only	from
+ز	zi	fn,only	from
+ز	z	fn	from
+به	ba	fn	to, with
+بر	bar	fn	on
+با	bā	fn,only	with
+بی	bē	fn,only	without
+تا	tā	fn	until, so that
+را	rā	fn,only	(object marker)
+اگر	agar	fn,only	if
+گر	gar	fn,only	if
+ار	ar	fn,only	if
+ور	war	fn,only	and if
+وگر	wagar	fn,only	and if
+مگر	magar	fn,only	unless, perhaps
+هم	ham	fn	also
+نیز	nēz	fn,only	also
+یا	yā	fn,only	or; O
+نه	na	fn,only	no, not
+نه	nuh	num	nine	1.2
+نه	nih	vpres	put	0.5
+نی	nay	noun	reed
+نی	nē	fn	no
+ای	ay	fn,only	O
+من	man	pron	I
+تو	tu	pron,only	you
+او	ō	pron,only	he, she
+وی	way	pron,only	he, she
+ما	mā	pron,only	we
+شما	šumā	pron,only	you (plural)
+ایشان	ēšān	pron,only	they
+این	īn	fn,only	this
+آن	ān	fn	that
+هر	har	fn,only	every
+همه	hama	pron,only	all
+هیچ	hēč	fn,only	none
+کی	kay	fn	when
+کی	kī	fn	who
+کجا	kujā	fn,only	where
+چرا	čirā	fn,only	why
+چند	čand	fn,only	how many
+چنین	čunīn	fn,only	such
+چنان	čunān	fn,only	so
+همچو	hamču	fn,only	like
+همچون	hamčūn	fn,only	like
+است	ast	fn,only	is
+است	st	fn	is (after a vowel: jāy-i ō-st)	0.3
+نیست	nēst	fn,only	is not
+هست	hast	fn,only	is
+بود	būd	fn,verb	was
+بود	buwad	fn,verb	be (may be)
+شد	šud	fn,vpast,only	became
+شود	šawad	fn,verb,only	becomes
+باد	bād	noun	wind
+باد	bād	fn,verb	may it be
+کز	kaz	fn,only	that from
+کاین	kīn	fn,only	that this
+کان	kān	fn	that that
+کاندر	kandar	fn,only	that in
+کو	kū	fn	that he; where is
+زان	zān	fn,only	from that
+زین	zīn	fn	from this
+وز	waz	fn,only	and from
+وین	wīn	fn,only	and this
+وان	wān	fn,only	and that
+اندر	andar	fn,only	in
+گرچه	garči	fn,only	although
+اگرچه	agarči	fn,only	although
+ورنه	warna	fn,only	otherwise
+مرا	marā	fn,only	me
+ترا	turā	fn,only	you (object)
+پس	pas	fn	then, behind
+پیش	pēš	noun,only	before, front
+سوی	sōy	noun,only	toward, side
+روی	rōy	noun	face
+رو	rō	noun	face
+رو	raw	vpres	go
+بوی	bōy	noun,only	scent
+بو	bō	noun,only	scent
+موی	mōy	noun,only	hair
+مو	mō	noun,only	hair
+خوی	xōy	noun,only	habit
+جوی	jōy	noun,vpres,only	stream; seek
+جو	jō	noun,vpres	stream; seek
+جو	jaw	noun	barley
+گوی	gōy	vpres,noun,only	say; ball
+گو	gō	vpres,only	say
+شو	šaw	vpres	become
+شنو	šinaw	vpres,only	hear
+شوی	šōy	vpres	wash
+پوی	pōy	vpres,only	run
+دگر	digar	adj,only	other
+دیگر	dīgar	adj,only	other
+هنوز	hanōz	adv,only	still
+امروز	imrōz	adv,only	today
+امشب	imšab	adv,only	tonight
+دوش	dōš	noun,only	last night; shoulder
+یک	yak	num,only	one
+دو	du	num,only	two
+سه	sē	num,only	three
+خود	xud	pron,only	self
+خوش	xuš	adj,only	pleasant
+الله	allāh	name,only	God
+خدای	xudāy	noun,only	God
+می	mē	fn	(verb prefix)
+می	may	noun	wine
+همی	hamē	fn,only	(verb prefix)
+آ	ā	vpres	come
+آی	āy	vpres	come
+ده	dih	vpres,noun	give; village
+ده	dah	num	ten
+# frequent words of the classical poets
+جا	jā	noun	place
+خرابات	xarābāt	noun	tavern
+صبح	subh	noun	morning
+قدح	qadah	noun	goblet
+زاهد	zāhid	noun	ascetic
+افت	uft	vpres	fall
+افتاد	uftād	vpast	fell
+نگه	nigah	noun	look
+بر	bar	vpres	carry
+وصال	wisāl	noun	union
+گدا	gadā	noun	beggar
+سر	sirr	noun	secret	0.8
+حور	hūr	noun	houri
+صومعه	sawmaʔa	noun	cloister
+طره	turra	noun	forelock
+محتسب	muhtasib	noun	morals officer
+هان	hān	fn	beware
+فرست	firist	vpres	send
+فرستاد	firistād	vpast	sent
+اسرار	asrār	noun	secrets
+شرح	šarh	noun	account
+ناب	nāb	adj	pure
+نظم	nazm	noun	verse, order
+گه	gah	noun	time
+عاقل	ʔāqil	adj	wise
+لوح	lawh	noun	tablet
+واعظ	wāʔiz	noun	preacher
+هیهات	hayhāt	fn	alas, far from it
+عارض	ʔāriz	noun	cheek
+غنیمت	ɣanīmat	noun	windfall
+طهارت	tahārat	noun	purity
+طبع	tabʔ	noun	nature
+گشا	gušā	vpres	open
+گشای	gušāy	vpres	open
+قصر	qasr	noun	palace
+آصف	āsaf	name	Asaf
+میانه	miyāna	noun	middle
+نثار	nisār	noun	scattering
+خضر	xizr	name	Khizr
+خضر	xizir	name	Khizr
+چاک	čāk	noun	rent, slit
+فی	fī	fn	in (Arabic)
+دهر	dahr	noun	time, the world
+گذر	guzar	vpres,noun	pass
+گذار	guzār	vpres	put, let
+عافیت	ʔāfiyat	noun	well-being
+آگه	āgah	adj	aware
+چک	čak	vpres	drip
+قد	qadd	noun	stature
+قد	qad	noun	stature
+وه	wah	fn	oh
+شکر	šakar	noun	sugar
+شکر	šakkar	noun	sugar
+شکر	šukr	noun	thanks
+گنه	gunah	noun	sin
+نما	numā	vpres	show
+نمای	numāy	vpres	show
+فرما	farmā	vpres	command
+فرمای	farmāy	vpres	command
+آرا	ārā	vpres	adorn
+آرای	ārāy	vpres	adorn
+افزا	afzā	vpres	increase
+افزای	afzāy	vpres	increase
+خیز	xēz	vpres	rise
+آمیز	āmēz	vpres	mix
+آویز	āwēz	vpres	hang
+انگیز	angēz	vpres	stir
+گریز	gurēz	vpres	flee
+سوز	sōz	vpres,noun	burn
+دوز	dōz	vpres	sew
+آموز	āmōz	vpres	learn
+افروز	afrōz	vpres	kindle
+فروش	furōš	vpres	sell
+کوش	kōš	vpres	strive
+پوش	pōš	vpres	wear
+نوش	nōš	vpres,noun	drink
+جوش	jōš	vpres,noun	boil
+بوس	bōs	vpres	kiss
+دان	dān	vpres	know
+توان	tawān	vpres	can
+خواه	xāh	vpres	want
+گیر	gīr	vpres	take
+آر	ār	vpres	bring
+آور	āwar	vpres	bring
+خور	xur	vpres	eat
+زن	zan	vpres	strike
+نشین	nišīn	vpres	sit
+بین	bīn	vpres	see
+باش	bāš	vpres	be
+دار	dār	vpres	have
+کن	kun	vpres	do
+# frequent words of classical poetry: the usual reading of each. Other readings stay available at a higher cost.
+دل	dil	noun	heart
+جان	jān	noun	soul, life
+چشم	čašm	noun	eye
+غم	ɣam	noun	sorrow
+عشق	ʔišq	noun	love
+یار	yār	noun	friend, beloved
+سر	sar	noun	head
+دست	dast	noun	hand
+پا	pā	noun	foot
+پای	pāy	noun	foot
+لب	lab	noun	lip
+زلف	zulf	noun	tress
+رخ	rux	noun	face, cheek
+شب	šab	noun	night
+روز	rōz	noun	day
+ماه	māh	noun	moon, month
+مه	mah	noun	moon
+سال	sāl	noun	year
+آب	āb	noun	water
+آتش	ātaš	noun	fire
+خاک	xāk	noun	dust, earth
+گل	gul	noun	flower
+باغ	bāɣ	noun	garden
+سرو	sarw	noun	cypress
+بلبل	bulbul	noun	nightingale
+مرغ	murɣ	noun	bird
+شمع	šamʔ	noun	candle
+پروانه	parwāna	noun	moth
+جام	jām	noun	cup
+باده	bāda	noun	wine
+ساقی	sāqī	noun	cupbearer
+مست	mast	adj	drunk
+خراب	xarāb	adj	ruined, drunk
+درد	dard	noun	pain
+دوا	dawā	noun	remedy
+راه	rāh	noun	road
+ره	rah	noun	road
+کار	kār	noun	work
+کس	kas	noun	person
+کسی	kasē	noun	someone
+مرد	mard	noun	man
+شاه	šāh	noun	king
+درویش	darwēš	noun	dervish
+پیر	pīr	noun	elder
+جوان	jawān	adj	young
+خدا	xudā	noun	God
+جهان	jahān	noun	world
+عالم	ʔālam	noun	world
+دنیا	dunyā	noun	world
+زمین	zamīn	noun	earth
+آسمان	āsmān	noun	sky
+فلک	falak	noun	heavens
+چرخ	čarx	noun	wheel, heavens
+عمر	ʔumr	noun	life
+وقت	waqt	noun	time
+دم	dam	noun	breath, moment
+نفس	nafas	noun	breath
+سخن	suxan	noun	speech
+حدیث	hadīs	noun	tale
+نام	nām	noun	name
+عقل	ʔaql	noun	reason
+هوش	hōš	noun	sense
+خرد	xirad	noun	wisdom
+هنر	hunar	noun	skill
+علم	ʔilm	noun	knowledge
+صبر	sabr	noun	patience
+مهر	mihr	noun	love; sun
+کرم	karam	noun	generosity
+زر	zar	noun	gold
+بس	bas	adv	enough, many
+بسی	basē	adv,only	many
+تن	tan	noun	body
+معنی	maʔnī	noun	meaning
+خورشید	xuršēd	noun,only	sun
+فرو	furō	adv,only	down
+زبان	zabān	noun	tongue
+روزی	rōzē	noun	one day
+روزی	rōzī	noun	daily bread	0.2
+یکی	yakē	num,only	one, someone
+دوست	dōst	noun	friend
+دشمن	dušman	noun	enemy
+خانه	xāna	noun	house
+شهر	šahr	noun	city
+کوی	kōy	noun,only	lane
+کو	kū	fn	that he; where is
+حال	hāl	noun	state
+خیال	xayāl	noun	image, fancy
+خواب	xāb	noun	sleep
+بخت	baxt	noun	fortune
+دولت	dawlat	noun	fortune, state
+نظر	nazar	noun	glance
+دیده	dīda	noun	eye
+اشک	ašk	noun	tear
+خون	xūn	noun	blood
+جگر	jigar	noun	liver, heart
+سینه	sīna	noun	breast
+گوش	gōš	noun	ear
+دهان	dahān	noun	mouth
+مو	mō	noun	hair
+ناز	nāz	noun	coquetry
+نیاز	niyāz	noun	need
+وفا	wafā	noun	faithfulness
+جفا	jafā	noun	cruelty
+وصل	wasl	noun	union
+هجر	hijr	noun	separation
+هجران	hijrān	noun	separation
+فراق	firāq	noun	separation
+شوق	šawq	noun	longing
+ذوق	zawq	noun	delight
+طرب	tarab	noun	joy
+عیش	ʔayš	noun	pleasure
+شادی	šādī	noun	joy
+اندوه	andōh	noun	grief
+امید	umēd	noun,only	hope
+بیم	bīm	noun	fear
+گناه	gunāh	noun	sin
+توبه	tawba	noun	repentance
+دعا	duʔā	noun	prayer
+حق	haqq	noun	truth, God
+حقیقت	haqīqat	noun	truth
+دین	dīn	noun	faith
+ایمان	īmān	noun	faith
+کفر	kufr	noun	unbelief
+مسجد	masjid	noun	mosque
+میخانه	mayxāna	noun,only	tavern
+میکده	maykada	noun,only	tavern
+پیاله	piyāla	noun	cup
+شراب	šarāb	noun	wine
+رند	rind	noun	libertine
+صوفی	sōfī	noun	Sufi
+شیخ	šayx	noun	sheikh
+حافظ	hāfiz	name	Hafez
+سعدی	saʔdī	name	Saadi
+بهار	bahār	noun	spring
+خزان	xazān	noun	autumn
+سبزه	sabza	noun	greenery
+چمن	čaman	noun	meadow
+صبا	sabā	noun	morning breeze
+نسیم	nasīm	noun	breeze
+کوه	kōh	noun	mountain
+دریا	daryā	noun	sea
+بحر	bahr	noun	sea
+موج	mawj	noun	wave
+گوهر	gawhar	noun	jewel
+در	dar	fn	in; door
+پر	pur	adj	full
+نو	naw	adj	new
+نیک	nēk	adj,only	good
+نیکو	nēkō	adj,only	good
+بد	bad	adj	bad
+خوب	xūb	adj	good
+زیبا	zēbā	adj,only	beautiful
+شیرین	šīrīn	adj	sweet
+تلخ	talx	adj	bitter
+سیاه	siyāh	adj	black
+سپید	sapēd	adj,only	white
+سفید	safēd	adj,only	white
+سبز	sabz	adj	green
+سرخ	surx	adj	red
+زرد	zard	adj	yellow
+بزرگ	buzurg	adj	great
+کوچک	kōčak	adj	small
+بلند	baland	adj	high
+دراز	darāz	adj	long
+تنگ	tang	adj	narrow
+تنها	tanhā	adj	alone
+همه	hama	pron	all
+دیر	dēr	adj,only	late
+زود	zūd	adj	soon
+اکنون	aknūn	adv	now
+کنون	kunūn	adv	now
+هرگز	hargiz	adv	never
+همیشه	hamēša	adv,only	always
+باز	bāz	adv	again; open
+پیدا	paydā	adj	visible
+پنهان	pinhān	adj	hidden
+نهان	nihān	adj	hidden
+کرد	kard	vpast	did
+رفت	raft	vpast	went
+آمد	āmad	vpast	came
+گفت	guft	vpast	said
+دید	dīd	vpast	saw
+داد	dād	vpast,noun	gave; justice
+داشت	dāšt	vpast	had
+گشت	gašt	vpast	became, turned
+خواست	xāst	vpast	wanted
+دانست	dānist	vpast	knew
+گرفت	girift	vpast	took
+آورد	āward	vpast	brought
+برد	burd	vpast	carried
+خورد	xurd	vpast	ate
+زد	zad	vpast	struck
+ماند	mānd	vpast	stayed
+نهاد	nihād	vpast	put
+نشست	nišast	vpast	sat
+یافت	yāft	vpast	found
+ساخت	sāxt	vpast	made
+سوخت	sōxt	vpast	burned
+ریخت	rēxt	vpast	poured
+بست	bast	vpast	tied
+شکست	šikast	vpast	broke
+رسید	rasīd	vpast	arrived
+کشید	kašīd	vpast	drew
+شنید	šinīd	vpast	heard
+پرسید	pursīd	vpast	asked
+ایستاد	ēstād	vpast	stood
+فرمود	farmūd	vpast	commanded
+نمود	namūd	vpast	showed
+گشود	gušūd	vpast	opened
+بخشید	baxšīd	vpast	forgave, gave
+مرد	murd	vpast	died	0.3
+مان	mān	vpres	stay
+یاب	yāb	vpres	find
+ساز	sāz	vpres,noun	make; instrument
+ریز	rēz	vpres	pour
+بند	band	vpres,noun	tie; bond
+شکن	šikan	vpres	break
+رس	ras	vpres	arrive
+کش	kaš	vpres	draw
+پرس	purs	vpres	ask
+ایست	ēst	vpres	stand
+بخش	baxš	vpres	forgive, give
+نگر	nigar	vpres	look
+گرد	gard	vpres,noun	turn; dust
+شناس	šinās	vpres	know
+خوان	xān	vpres	read, call
+ران	rān	vpres	drive
+میر	mīr	vpres	die
+پذیر	pazīr	vpres	accept
+گزین	guzīn	vpres	choose
+آفرین	āfarīn	vpres,noun	create; praise
+نواز	nawāz	vpres	caress
+انداز	andāz	vpres	throw
+پرداز	pardāz	vpres	attend to
+تاز	tāz	vpres	gallop
+گداز	gudāz	vpres	melt
+ترس	tars	vpres,noun	fear
+خند	xand	vpres	laugh
+نال	nāl	vpres	moan
+چین	čīn	vpres	pick
+تاب	tāb	vpres,noun	shine; endurance
+میان	miyān	noun	middle
+نامه	nāma	noun	letter, book
+مردم	mardum	noun	people
+گیتی	gētī	noun,only	world
+نبرد	nabard	noun	battle
+درم	diram	noun	silver coin
+آیین	āyīn	noun,only	custom, rite
+# older spellings of small words, more frequent words, and names of the Shahnameh
+آنک	ānki	fn	
+کای	kay	fn	
+ازان	azān	fn	
+چونک	čūnki	fn	
+ازین	azīn	fn	
+زانک	zānki	fn	
+ورا	warā	fn	
+توی	tuyī	fn	
+زو	zō	fn	
+ازو	azō	fn	
+آنچ	ānči	fn	
+وزان	wazān	fn	
+تست	tust	fn	
+ولیکن	walēkin	fn	
+هرچ	harči	fn	
+آنگه	āngah	fn	
+هله	hala	fn	
+تویی	tuyī	fn	
+اندرین	andarīn	fn	
+درین	darīn	fn	
+ایچ	ēč	fn	
+ولیک	walēk	fn	
+کزو	kazō	fn	
+کزان	kazān	fn	
+اندران	andarān	fn	
+وزین	wazīn	fn	
+ازیشان	azēšān	fn	
+اندرو	andarō	fn	
+هرک	harki	fn	
+همانگه	hamāngah	fn	
+آنکه	ānki	fn	
+بدانگه	badāngah	fn	
+چنانک	čunānki	fn	
+چنانچون	čunānčūn	fn	
+وزو	wazō	fn	
+چنو	čunō	fn	
+کامروز	kimrōz	fn	
+جزین	juzīn	fn	
+کامد	kāmad	fn	
+آنگهی	āngahē	fn	
+والله	wallāh	fn	
+الحق	alhaq	fn	
+زینهار	zīnhār	fn	
+هذا	hāzā	fn	
+لا	lā	fn	
+لم	lam	fn	
+لی	lī	fn	
+قال	qāl	fn	
+نعم	naʔam	fn	
+هو	hū	fn	
+سزد	sazad	fn	
+نهای	naʔī	fn	
+چونی	čūnī	fn	
+کیی	kayī	fn	
+برون	birūn	noun	
+سپه	sipah	noun	
+خویشتن	xēštan	noun	
+زار	zār	noun	
+فراز	farāz	noun	
+یکسر	yaksar	noun	
+دینار	dīnār	noun	
+کوس	kōs	noun	
+چندی	čandē	noun	
+گهر	guhar	noun	
+جسم	jism	noun	
+خمار	xumār	noun	
+سرافراز	sarafrāz	noun	
+الدین	uddīn	noun	
+فزون	fuzūn	noun	
+دوان	dawān	noun	
+رهنمای	rahnumāy	noun	
+شهنشاه	šahanšāh	noun	
+صف	saff	noun	
+زاری	zārī	noun	
+جایگه	jāygah	noun	
+سجده	sajda	noun	
+پراگنده	parāganda	noun	
+کیان	kayān	noun	
+گرانمایه	girānmāya	noun	
+خلعت	xilʔat	noun	
+جهانجوی	jahānjōy	noun	
+آنکس	ānkas	noun	
+افزون	afzūn	noun	
+اقبال	iqbāl	noun	
+اینجا	īnjā	noun	
+پذیره	pazīra	noun	
+غرقه	ɣarqa	noun	
+پیلتن	pīltan	noun	
+خموش	xamōš	noun	
+هشیار	hušyār	noun	
+جزو	juzw	noun	
+غمزه	ɣamza	noun	
+نعمت	niʔmat	noun	
+شاهنشهی	šāhanšahī	noun	
+روزن	rōzan	noun	
+هرانکس	harānkas	noun	
+هرآنکس	harānkas	noun	
+زفت	zaft	noun	
+عنبر	ʔanbar	noun	
+بدگمان	badgumān	noun	
+ترگ	targ	noun	
+سرانجام	saranjām	noun	
+منکر	munkir	noun	
+انبیا	anbiyā	noun	
+بداندیش	badandēš	noun	
+جود	jūd	noun	
+نظاره	nazzāra	noun	
+شارستان	šāristān	noun	
+روشنروان	rōšanrawān	noun	
+اصحاب	ashāb	noun	
+طلایه	talāya	noun	
+نکو	nikō	noun	
+نیکبخت	nēkbaxt	noun	
+رخسار	ruxsār	noun	
+رهنمون	rahnamūn	noun	
+سپس	sipas	noun	
+طوطی	tōtī	noun	
+حلق	halq	noun	
+کوته	kōtah	noun	
+سراپرده	sarāparda	noun	
+بدخواه	badxāh	noun	
+قعر	qaʔr	noun	
+جهل	jahl	noun	
+فسون	fusūn	noun	
+شاهوار	šāhwār	noun	
+مفخر	mafxar	noun	
+ساله	sāla	noun	
+مرغزار	marɣzār	noun	
+رستخیز	rastaxēz	noun	
+کهتر	kihtar	noun	
+شادکام	šādkām	noun	
+رویین	rōyīn	noun	
+بصر	basar	noun	
+پیروزگر	pērōzgar	noun	
+سجود	sujūd	noun	
+پراندیشه	purandēša	noun	
+کجایی	kujāyī	noun	
+لامکان	lāmakān	noun	
+فزونی	fuzūnī	noun	
+پرخاشجوی	parxāšjōy	noun	
+شایسته	šāyista	noun	
+آنی	ānī	noun	
+برآورده	barāwarda	noun	
+نیکخواه	nēkxāh	noun	
+احوال	ahwāl	noun	
+آزادگان	āzādagān	noun	
+سخنگوی	suxangōy	noun	
+هرگونه	hargōna	noun	
+مخمور	maxmūr	noun	
+ورای	warāy	noun	
+نطق	nutq	noun	
+روشنایی	rōšanāyī	noun	
+جهانآفرین	jahānāfarīn	noun	
+چست	čust	noun	
+صلا	salā	noun	
+العشق	alʔišq	noun	
+کنیزک	kanīzak	noun	
+سیصد	sēsad	noun	
+مژگان	mižgān	noun	
+نهیب	nihēb	noun	
+صلح	sulh	noun	
+رخساره	ruxsāra	noun	
+بوده	būda	noun	
+خمر	xamr	noun	
+گوشوار	gōšwār	noun	
+یکسره	yaksara	noun	
+عقیق	ʔaqīq	noun	
+نژند	nižand	noun	
+پردهسرای	pardasarāy	noun	
+شهان	šahān	noun	
+نوبهار	nawbahār	noun	
+حریر	harīr	noun	
+افلاک	aflāk	noun	
+پیشگاه	pēšgāh	noun	
+پرخون	purxūn	noun	
+ختن	xutan	noun	
+هفتاد	haftād	noun	
+رامشگران	rāmišgarān	noun	
+بیچون	bēčūn	noun	
+کافور	kāfūr	noun	
+دخت	duxt	noun	
+طواف	tawāf	noun	
+هش	huš	noun	
+یاره	yāra	noun	
+سبق	sabaq	noun	
+قرص	qurs	noun	
+تبیره	tabīra	noun	
+قیاس	qiyās	noun	
+تجلی	tajallī	noun	
+رهایی	rahāyī	noun	
+کیانی	kayānī	noun	
+بروبر	barōbar	noun	
+طرفه	turfa	noun	
+اوصاف	awsāf	noun	
+بینداخت	biyandāxt	noun	
+یکدگر	yakdigar	noun	
+خس	xas	noun	
+کوهسار	kōhsār	noun	
+کدامین	kudāmīn	noun	
+گنهکار	gunahkār	noun	
+رزمگه	razmgah	noun	
+مونس	mūnis	noun	
+سعد	saʔd	noun	
+اینها	īnhā	noun	
+پود	pūd	noun	
+بدکنش	badkuniš	noun	
+نبیره	nabīra	noun	
+تاراج	tārāj	noun	
+همنشین	hamnišīn	noun	
+سخره	suxra	noun	
+فتی	fatā	noun	
+سرآمد	sarāmad	noun	
+کوثر	kawsar	noun	
+ستیز	sitēz	noun	
+زمن	zaman	noun	
+دغل	daɣal	noun	
+پیمبر	payambar	noun	
+سپرد	sipurd	vpast	
+فتاد	fitād	vpast	
+فزود	fuzūd	vpast	
+اوفتاد	ōftād	vpast	
+اوفت	ōft	vpres	
+فت	fit	vpres	
+فروز	furōz	vpres	
+ره	rah	vpres	
+گیو	gēw	name	
+طوس	tūs	name	
+کاووس	kāwūs	name	
+کاوس	kāwus	name	
+تهمتن	tahamtan	name	
+گستهم	gustaham	name	
+هومان	hūmān	name	
+کیخسرو	kayxusraw	name	
+قباد	qubād	name	
+جیحون	jayhūn	name	
+گرسیوز	garsēwaz	name	
+گرگین	gurgīn	name	
+برزین	burzīn	name	
+فریبرز	farīburz	name	
+نوذر	nawzar	name	
+سیاووش	siyāwuš	name	
+ارجاسپ	arjāsp	name	
+زریر	zarēr	name	
+خراد	xurrād	name	
+شنگل	šangul	name	
+کاموس	kāmūs	name	
+منذر	munzir	name	
+نوشینروان	nōšīnrawān	name	
+لهراسپ	luhrāsp	name	
+زواره	zawāra	name	
+سودابه	sūdāba	name	
+بوزرجمهر	būzarjmihr	name	
+بندوی	bindōy	name	
+ساوه	sāwa	name	
+پشوتن	pašūtan	name	
+مهراب	mihrāb	name	
+فرشیدورد	faršīdward	name	
+اردوان	ardawān	name	
+افندی	afandī	name	
+نزد	nazd	noun	near
+نزدیک	nazdīk	adj	near
+# found while reading the Masnavi
+سیه	siyah	adj	black
+بدو	badō	fn	to him
+بدو	bidaw	verb	run	0.5
+نتوان	natwān	fn,verb	cannot
+نتواند	natwānad	fn,verb	cannot
+نتوانم	natwānam	fn,verb	I cannot
+نتوانی	natwānī	fn,verb	you cannot
+نتوانست	natwānist	fn,verb	could not
+نبشت	nibišt	vpast	wrote
+نوشت	nawišt	vpast	wrote
+نویس	nawīs	vpres	write
+حق	haq	noun	truth, God	0.1
+# found by reading the lines that did not fit: contractions with که, small words
+بلک	balk	fn	but rather (بلکه)
+وانک	wānk	fn	and he who
+ایدونک	ēdūnk	fn	so that
+چندانک	čandānk	fn	as much as
+همچنانک	hamčunānk	fn	just as
+بدانک	badānk	fn	to that which; know that
+بوک	būk	fn	maybe (بود که)
+زیشان	zēšān	fn	from them
+وانگه	wāngah	fn	and then
+وانگهی	wāngahī	fn	and then
+بهم	baham	fn	together
+برهم	barham	fn	together; upset
+درهم	darham	fn	tangled
+واندر	wandar	fn	and in
+فرا	farā	fn	forth, towards
+زی	zī	fn,vpres,verb,only	towards; live
+علیک	ʔalayk	fn	upon you (Arabic)
+انا	anā	fn	I (Arabic)
+انت	anta	fn	you (Arabic)
+انتم	antum	fn	you all (Arabic)
+الیه	ilayh	fn	to him (Arabic)
+راجعون	rājiʔūn	fn	returning (Arabic)
+# frequent words of the four poets that were missing
+سرکش	sarkaš	adj	rebellious
+گردنکش	gardankaš	adj	proud, mighty
+کمانکش	kamānkaš	noun	archer
+بخرد	bixrad	adj	wise
+پیک	payk	noun	messenger
+پست	past	adj	low
+قارون	qārūn	name	Korah
+تکبر	takabbur	noun	pride
+تفکر	tafakkur	noun	thought
+عقبی	ʔuqbā	noun	the hereafter
+سرمست	sarmast	adj	drunk
+سرشک	sirišk	noun	tear
+زلفین	zulfayn	noun	two tresses
+حقارت	haqārat	noun	contempt
+حجله	hajla	noun	bridal chamber
+کوکبه	kawkaba	noun	retinue
+مسأله	masʔala	noun	question
+مکارم	makārim	noun	noble deeds
+کشتی	kaštī	noun	ship (older reading)	0.5
+فتوی	fatwā	noun	ruling
+منبر	minbar	noun	pulpit
+کرشمه	kirišma	noun	coquetry
+نگار	nigār	vpres,noun	paint; beloved
+نگارین	nigārīn	adj	painted, lovely
+نگارستان	nigāristān	noun	picture gallery
+دیرین	dērīn	adj	ancient
+پشمین	pašmīn	adj	woollen
+چوبین	čōbīn	adj	wooden
+زیرین	zērīn	adj	lower
+دوشین	dōšīn	adj	of last night
+آخرین	āxirīn	adj	last
+نیش	nēš	noun	sting
+شباب	šabāb	noun	youth
+الفت	ulfat	noun	affection
+مفتول	maftūl	adj	twisted
+رضوان	rizwān	name	Rizwan; paradise
+سیراب	sērāb	adj	well-watered
+کارستان	kāristān	noun	great deed
+کدورت	kudūrat	noun	grief, murk
+ملال	malāl	noun	weariness
+ملالت	malālat	noun	weariness
+هاروت	hārūt	name	Harut
+مغیلان	muɣīlān	noun	acacia thorn
+ظلمات	zulumāt	noun	darkness
+ظلمات	zulmāt	noun	darkness	0.3
+فرامش	farāmuš	adj	forgotten
+یمین	yamīn	noun	right hand; oath
+نعلین	naʔlayn	noun	pair of shoes
+مستوجب	mustawjib	adj	deserving
+وجه	wajh	noun	face, way
+منقطع	munqatiʔ	adj	cut off
+تناور	tanāwar	adj	stout
+جلادت	jalādat	noun	bravery
+جهالت	jahālat	noun	ignorance
+خاصیت	xāsiyat	noun	property
+حلوا	halwā	noun	sweet
+دهشت	dahšat	noun	terror
+مغفر	miɣfar	noun	helmet
+مدبر	mudabbir	noun	manager
+مدبر	mudbir	adj	luckless	0.3
+ابله	ablah	adj	foolish
+حلاوت	halāwat	noun	sweetness
+شقاوت	šaqāwat	noun	wretchedness
+جبریل	jibrīl	name	Gabriel
+ملوک	mulūk	noun	kings
+مزید	mazīd	noun	increase
+مأمون	maʔmūn	name	Mamun; safe
+زید	zayd	name	Zayd
+خلد	xuld	noun	paradise
+پشیز	pašīz	noun	small coin
+ملائک	malāʔik	noun	angels
+کبریا	kibriyā	noun	majesty
+مستغنی	mustaɣnī	adj	free of need
+سدره	sidra	noun	the lote tree
+فربه	farbih	adj	fat
+خساست	xasāsat	noun	meanness
+نخیل	naxīl	noun	palm trees
+تاجیک	tājīk	name	Tajik
+نفی	nafy	noun	negation
+منجم	munajjim	noun	astrologer
+کنیز	kanīz	noun	maid
+اشکسته	iškasta	adj	broken
+اشکست	iškast	vpast	broke
+هندستان	hindustān	name	India
+مشورت	mašwarat	noun	counsel
+روبه	rōbah	noun	fox
+منافق	munāfiq	noun	hypocrite
+برهان	burhān	noun	proof
+پیغامبر	payɣāmbar	noun	prophet
+موحد	muwahhid	noun	monotheist
+فنون	funūn	noun	arts
+نمرود	namrūd	name	Nimrod
+چرک	čirk	noun	dirt
+مسبب	musabbib	noun	causer
+مسبح	musabbih	noun	one who praises
+خجلت	xijlat	noun	shame
+سمین	samīn	adj	fat
+فرجه	furja	noun	gap
+مقرون	maqrūn	adj	joined
+ممیز	mumayyiz	adj	discerning
+سواره	suwāra	noun	rider
+جانور	jānwar	noun	animal
+مرتبت	martabat	noun	rank
+مکین	makīn	adj	settled
+بدایت	bidāyat	noun	beginning
+سرمد	sarmad	adj	eternal
+قوام	qiwām	noun	firmness
+سید	sayyid	noun	lord
+آبستان	ābistān	adj	pregnant
+ریحان	rayhān	noun	basil
+الهی	ilāhī	adj	divine
+قرابه	qarāba	noun	flask
+مهیا	muhayyā	adj	ready
+دواب	dawāb	noun	beasts
+آزرم	āzarm	noun	modesty, respect
+کفت	kift	noun	shoulder
+بتر	batar	adj	worse
+بوستان	bōstān	noun	garden
+# a doubled last letter is often said single, and the metre shows which
+خط	xat	noun	line, script	0.2
+حس	his	noun	sense	0.2
+شر	šar	noun	evil	0.2
+# compounds
+خاکروب	xākrōb	noun	sweeper
+گره‌گیر	girihgīr	adj	knotted
+گره‌گشای	girihgušāy	adj	knot-opening
+پرآشوب	purāšōb	adj	full of turmoil
+بی‌محل	bēmahal	adj	out of place
+می‌خواره	mayxāra	noun	wine-drinker
+چمن‌آرای	čamanārāy	noun	gardener
+عنبربو	ʔanbarbō	adj	amber-scented
+دلفروز	dilfurōz	adj	heart-brightening
+سپیده‌دمان	sapēdadamān	noun	dawn
+ستاره‌شمر	sitārašumar	noun	astrologer
+تیره‌روان	tīrarawān	adj	dark-souled
+# verb stems
+آزرد	āzurd	vpast	hurt
+آزار	āzār	vpres,noun	hurt
+شمر	šumar	vpres	count
+خسب	xusb	vpres	sleep
+فکن	fikan	vpres	throw
+فکند	fikand	vpast	threw
+خرام	xirām	vpres	walk gracefully
+سرای	sarāy	vpres	sing
+ستیز	sitēz	vpres,noun	quarrel
+سپار	sipār	vpres	entrust
+خست	xast	vpast	wounded
+در	dar	noun,only	door
+در	durr	noun	pearl	1
+در	dur	noun	pearl	1.2
+# names, mostly of the Shahnameh and of old Khorasan
+هیون	hayūn	noun	camel
+کرنای	karnāy	noun	trumpet
+بدره	badra	noun	purse of gold
+برگستوان	bargustuwān	noun	horse armour
+میرین	mīrīn	name	Mirin
+آفریدون	āfirīdūn	name	Faridun
+گلزریون	gulzaryūn	name	Gulzaryun
+اسپنوی	ispanōy	name	Ispanoy
+هرمزد	hurmuzd	name	Hormozd
+کنابد	kunābad	name	Kunabad
+گردوی	gurdōy	name	Gurdoy
+گودرز	gōdarz	name	Godarz
+فرودین	farwadīn	noun	Farvardin
+آموی	āmūy	name	the Oxus
+آمو	āmū	name	the Oxus
+مولیان	mūliyān	name	Muliyan, a stream of Bukhara
+پرنیان	parniyān	noun	silk
+کژی	kažžī	noun	crookedness	0.2
+جوی	jawē	noun	a barleycorn	0.3
+امید	ummēd	noun	hope (doubled m, in verse)	0.3
+# found reviewing the recording baits, 2026-10-15
+یارب	yārab	fn	O Lord
+حدیقه	hadīqa	noun	garden
+پرهیز	parhēz	vpres,noun	abstain; abstinence
+خمید	xamīd	vpast	bent
+خرامید	xirāmīd	vpast	walked gracefully
+نالید	nālīd	vpast	lamented
+آرامید	ārāmīd	vpast	rested
+بالید	bālīd	vpast	grew
+جهید	jahīd	vpast	leapt
+خواره	xāra	noun	-drinker, -eater (in compounds)
+مستدل	mustadill	adj	arguing by proof
+پرند	parand	noun	silk
+عمران	ʔimrān	name	Imran (father of Moses)
+عمران	ʔumrān	noun	prosperity	0.3
+کان	kān	noun	mine (of gems)
+روا	rawā	adj	permissible
+بستان	bōstān	noun	garden
+بستان	bustān	noun	garden (short, where the metre wants it)	0.2

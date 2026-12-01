@@ -6,8 +6,8 @@ Paste a Persian poem and hear it recited in **Dari**. Free, offline, Windows.
 
 One app, two parts:
 
-- **خواندن / Recite** — paste a poem and press بخوان. Click any bait to play from there; the player at the bottom has previous / next, a timeline you can click, speed, voice, and saving to a WAV file. Space plays and pauses, the arrow keys move between baits. Any word can be changed: double-click it, or switch to **اصلاح خوانش** and click it. The word editor offers the other readings in Persian script, the vowel marks letter by letter (and ī/ē, ū/ō on ی and و), and the ezafe; **فقط همین‌جا** uses the reading in this line, **برای همیشه** keeps it for the word everywhere.
-- **آموزش / Train** — **کتابخانه و واژه‌ها** (the poems kept on this computer, adding poets from Ganjoor, how words are read, the Dari sound guide), recording, and **ساختن صدا** (training, and a place to hear any voice read a bait).
+- **Recite / خواندن** — paste a poem and press بخوان. Click any bait to play from there; the player at the bottom has previous / next, a timeline you can click, speed, voice, and saving to a WAV file. Space plays and pauses, the arrow keys move between baits. Any word can be changed: double-click it, or switch to **اصلاح خوانش** and click it. The word editor offers the other readings in Persian script, the vowel marks letter by letter (and ī/ē, ū/ō on ی and و), and the ezafe; **فقط همین‌جا** uses the reading in this line, **برای همیشه** keeps it for the word everywhere.
+- **Train / آموزش** — **کتابخانه و واژه‌ها** (the poems kept on this computer, adding poets from Ganjoor, how words are read, the Dari sound guide), recording, and **ساختن صدا** (training, and a place to hear any voice read a bait).
 
 ## Run
 

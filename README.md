@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.png" alt="Sher Sara: Persian poems, recited in Dari" width="100%"></p>
+
 # Sher Sara — شعر سرا
 
 Paste a Persian poem and hear it recited in **Dari**. Free, offline, Windows.
